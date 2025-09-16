@@ -1,0 +1,13 @@
+d-fire.zip
+fire-dataset/
+Dockerfile
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+.env.*
+fine_tuned_clip_model_final/
+checkpoints/
